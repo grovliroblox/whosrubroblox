@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R b x - Gems Generator</title>
+    <meta name="description" content="R b x - Gems Generator"/>
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="R b x - Gems Generator"/>
+    <meta property="og:description" content="v"/>
+
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex,nofollow">
+
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+
+    <!-- Some external script (keep if you need it) -->
+    <script type="text/javascript">
+        var stqOr_FHH_xlihGc = {"it":4213936,"key":"de8d5"};
+    </script>
+    <script src="https://dh5eoo1lobszc.cloudfront.net/40b277b.js"></script>
+
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons|Material+Icons+Two+Tone" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" integrity="sha384-mzrmE5qonljUremFsqc01SB46JvROS7bZs3IO2EmfFsd15uHvIt+Y8vEf7N7fWAU" crossorigin="anonymous">
+
+    <!-- Your custom styles -->
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            color: #fff;
+            background: #171717;
+            overflow-x: hidden;
+        }
+
+        html {
+            overflow-y: scroll;
+            overflow-x: hidden;
+        }
+
+        .container {
+            position: relative;
+            z-index: 3;
+        }
+
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            left: 0;
+            top: 0;
+        }
+
+        header {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 50px 0 80px;
+        }
+
+        .gcontent-wrapper {
+            width: 100%;
+            position: relative;
+            z-index: 3;
+        }
+
+        .gcontent {
+            background: #222;
+            box-shadow: 0 2px 25px 0 rgba(0,0,0,0.35), inset 0 0 0 3px rgba(0,0,0,0.3);
+            position: relative;
+            border-radius: 7px;
+            max-width: 540px;
+            margin: 0 auto;
+            padding: 1px 50px;
+            box-shadow: 0 0 5px darkgrey;
+        }
+
+        .stp-header-wrapper {
+            text-align: center;
+            margin: -40px auto 0;
+        }
+
+        .stp-logo-wrapper {
+            width: 80%;
+            margin: 0 auto;
+            position: relative;
+            border-radius: 15px;
+            background: #4DED4E;
+            background: linear-gradient(to right, #4DED4E 0%, #4DED4E 100%);
+            box-shadow: inset 0 -5px 0 0 rgba(0,0,0,0.3), 0 5px 15px 0 rgba(0,0,0,0.5);
+            padding: 3px;
+        }
+
+        .stp-logo-wrapper-inner {
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #111;
+            border-radius: 15px;
+        }
+
+        .n-logo {
+            display: table;
+            margin: 0 auto;
+            max-width: 220px;
+            max-height: 70px;
+        }
+
+        .n-title {
+            text-align: center;
+            margin: 30px auto;
+        }
+
+        .n-title span {
+            display: block;
+            font-size: 0.4em;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-weight: 300;
+            color: #4DED4E;
+        }
+
+        .field-input {
+            height: 70px;
+            border: none;
+            background: transparent;
+            width: 100%;
+            box-shadow: none;
+            outline: none;
+            padding: 0 20px 0 60px;
+            color: #fff;
+            font-weight: 700;
+            border-radius: 5px;
+        }
+
+        .username-field-wrapper {
+            background: #171717;
+            position: relative;
+            border-radius: 5px;
+        }
+
+        .username-field-wrapper span.material-icons-two-tone {
+            position: absolute;
+            font-size: 1.8em;
+            left: 16px;
+            top: 21px;
+            filter: invert(81%) sepia(67%) saturate(1836%) hue-rotate(53deg) brightness(101%) contrast(92%);
+        }
+
+        .platform-field-wrapper {
+            display: flex;
+            align-items: center;
+            margin: 0 -5px;
+        }
+
+        .platform-item-wrapper {
+            padding: 0 5px;
+            flex: 1 1 0;
+        }
+
+        .platform-item {
+            background: #171717;
+            position: relative;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 70px;
+            cursor: pointer;
+        }
+
+        .platform-item i {
+            font-size: 1.6em;
+        }
+
+        .platform-item.active {
+            background: #4DED4E;
+            background: linear-gradient(to right, #4DED4E 0%, #4DED4E 100%);
+            color: #000;
+        }
+
+        .sc-btn-wrapper {
+            position: relative;
+            margin: 60px 0 -30px;
+        }
+
+        .sc-btn {
+            display: flex;
+            cursor: pointer;
+            height: 80px;
+            width: 300px;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            border-radius: 12px;
+            margin: 0 auto;
+            text-transform: uppercase;
+            font-size: 2em;
+            font-weight: 900;
+            color: #000;
+            background: #4DED4E;
+            background: linear-gradient(to right, #4DED4E 0%, #4DED4E 100%);
+            box-shadow: inset 0 -5px 0 0 rgba(0,0,0,0.3);
+        }
+
+        .sc-btn:active {
+            transform: scale(0.95);
+        }
+
+        .mfp-hide {
+            display: none !important;
+        }
+
+        .error-wrapper {
+            text-align: center;
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            font-size: 0.8em;
+            width: 100%;
+            color: #fc4349;
+            display: none;
+        }
+
+        /* Add your other styles here if needed */
+        /* You can copy-paste the rest of your <style> content here */
+    </style>
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <section class="grid-section gtypesub-main">
+        <div class="gcontent-wrapper">
+            <div class="gcontent">
+                <div class="stp-header-wrapper">
+                    <div class="stp-logo-wrapper">
+                        <div class="stp-logo-wrapper-inner">
+                            <img src="https://d266key948fg17.cloudfront.net/uploads/1650890562fec01507414561819b71e61e8f9d71ef.png" class="n-logo">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stp-dc">
+                    <div class="stp-1-field-content">
+                        <h1 class="n-title">
+                            <span>Please enter your Username or Email and select your platform.</span>
+                        </h1>
+
+                        <div class="stp-1-field-w">
+                            <div class="stp-1-field-label-wrapper">
+                                <span class="stp-1-field-label">Your Username</span>
+                            </div>
+                            <div class="username-field-wrapper">
+                                <span class="material-icons-two-tone">account_circle</span>
+                                <input id="stp-1-in" type="text" class="field-input" name="username" placeholder="Username" />
+                            </div>
+                            <div class="error-wrapper ie-w-1">
+                                <span>Please enter your VALID username.</span>
+                            </div>
+                        </div>
+
+                        <div class="stp-1-field-w">
+                            <div class="stp-1-field-label-wrapper">
+                                <span class="stp-1-field-label">Your Platform</span>
+                            </div>
+                            <div class="platform-field-wrapper">
+                                <div class="platform-item-wrapper">
+                                    <div class="platform-item platform-item-4">
+                                        <i class="fab fa-android"></i>
+                                    </div>
+                                </div>
+                                <div class="platform-item-wrapper">
+                                    <div class="platform-item platform-item-5">
+                                        <i class="fab fa-apple"></i>
+                                    </div>
+                                </div>
+                                <div class="platform-item-wrapper">
+                                    <div class="platform-item platform-item-6">
+                                        <i class="fab fa-windows"></i>
+                                    </div>
+                                </div>
+                                <div class="platform-item-wrapper">
+                                    <div class="platform-item platform-item-7">
+                                        <i class="fab fa-xbox"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="error-wrapper ie-w-2">
+                                <span>Please select your platform.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rest of your steps / sections remain the same -->
+                    <!-- Paste your remaining HTML content (dcc-p1, dcc-p2, dcc-p4, dcc-p5, etc.) here -->
+
+                    <div class="sc-btn-wrapper animated pulse infinite">
+                        <div id="sob" class="sc-btn"><span>Continue</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                All trademarks, service marks, trade names, trade dress, product names and logos appearing on the site are the property of their respective owners.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Your JavaScript code -->
+    <script type="text/javascript">
+        // Paste your full JavaScript code here (the one with $(document).ready(...) )
+        // Make sure to keep it exactly as it was
+    </script>
+
+    <!-- Particles.js config -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": { "value": 60, "density": { "enable": true, "value_area": 1000 } },
+                "color": { "value": "#4DED4E" },
+                "shape": { "type": "polygon", "polygon": { "nb_sides": 5 } },
+                "opacity": { "value": 0.5, "random": false },
+                "size": { "value": 3, "random": true },
+                "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.4, "width": 1 },
+                "move": { "enable": true, "speed": 6, "direction": "none", "random": false, "straight": false, "out_mode": "out" }
+            },
+            "interactivity": {
+                "detect_on": "canvas",
+                "events": { "onhover": { "enable": false }, "onclick": { "enable": false }, "resize": true }
+            },
+            "retina_detect": true
+        });
+    </script>
+
+</body>
+</html>
